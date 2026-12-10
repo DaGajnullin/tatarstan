@@ -1,0 +1,1 @@
+Установите Ruby и Bundler. В папке проекта выполните bundle install, затем bundle exec jekyll serve. Откройте http://localhost:4000. Для просмотра без установки откройте preview/index.html. Preview — предварительно сформированная HTML-версия, не результат запуска Jekyll.
